@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RYB Logística | Tu socio logístico</title>
+
+<link rel="stylesheet" href="css/styles.css">
+
+<script src="js/script.js" defer></script>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>RYB LOGÍSTICA</h1>
+
+<nav>
+
+<a href="index.html">Inicio</a>
+<a href="#servicios">Servicios</a>
+<a href="tracking.html">Seguimiento</a>
+<a href="calculadora.html">Calcular Envío</a>
+<a href="#instagram">Galería</a>
+<a href="#contacto">Contacto</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>Tu socio logístico</h2>
+
+<p>
+Soluciones integrales para optimizar envíos,
+distribución y operaciones logísticas.
+</p>
+
+<a href="tracking.html" class="btn">Rastrear envío</a>
+
+</section>
+
+<section id="servicios">
+
+<h2>Servicios</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Distribución</h3>
+<p>Entrega segura y eficiente de paquetes.</p>
+</div>
+
+<div class="card">
+<h3>Gestión logística</h3>
+<p>Optimización de procesos logísticos.</p>
+</div>
+
+<div class="card">
+<h3>Almacenamiento</h3>
+<p>Gestión de inventarios y mercadería.</p>
+</div>
+
+<div class="card">
+<h3>Seguimiento</h3>
+<p>Control completo de envíos.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="instagram">
+
+<h2>Galería</h2>
+
+<div class="insta-grid">
+
+<img src="https://source.unsplash.com/300x300/?truck">
+<img src="https://source.unsplash.com/300x300/?delivery">
+<img src="https://source.unsplash.com/300x300/?warehouse">
+<img src="https://source.unsplash.com/300x300/?logistics">
+
+</div>
+
+</section>
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<p>📧 ryblogistica@gmail.com</p>
+
+<p>📱 +54 9 11 2839 2020</p>
+
+<a href="https://wa.me/5491128392020" class="btn">
+Contactar por WhatsApp
+</a>
+
+</section>
+
+<footer>
+
+<p>© 2026 RYB Logística</p>
+
+</footer>
+
+</body>
+</html>

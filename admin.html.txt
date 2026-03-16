@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Panel Admin</title>
+
+</head>
+
+<body>
+
+<h1>Panel de administración</h1>
+
+<h3>Agregar envío</h3>
+
+<input placeholder="Código">
+
+<input placeholder="Estado">
+
+<button>Guardar</button>
+
+</body>
+
+</html>

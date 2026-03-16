@@ -1,0 +1,37 @@
+function track(){
+
+let codigo=document.getElementById("trackingInput").value
+
+let resultado=document.getElementById("resultado")
+
+if(codigo=="RYB123"){
+
+resultado.innerHTML="📦 En camino"
+
+}
+
+else if(codigo=="RYB456"){
+
+resultado.innerHTML="🚚 En reparto"
+
+}
+
+else{
+
+resultado.innerHTML="❌ Código no encontrado"
+
+}
+
+}
+
+function calcular(){
+
+let peso=document.getElementById("peso").value
+
+let distancia=document.getElementById("distancia").value
+
+let precio=(peso*200)+(distancia*5)
+
+document.getElementById("precio").innerHTML="Costo estimado: $"+precio
+
+}

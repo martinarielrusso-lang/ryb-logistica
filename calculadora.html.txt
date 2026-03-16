@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Calculadora de Envío</title>
+
+<link rel="stylesheet" href="css/styles.css">
+
+<script src="js/script.js"></script>
+
+</head>
+
+<body>
+
+<h1>Calcular costo de envío</h1>
+
+<input id="peso" placeholder="Peso en kg">
+
+<input id="distancia" placeholder="Distancia en km">
+
+<button onclick="calcular()">Calcular</button>
+
+<p id="precio"></p>
+
+<a href="index.html">Volver</a>
+
+</body>
+
+</html>

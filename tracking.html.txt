@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Seguimiento de Envíos</title>
+
+<link rel="stylesheet" href="css/styles.css">
+
+<script src="js/script.js"></script>
+
+</head>
+
+<body>
+
+<h1>Seguimiento de Envío</h1>
+
+<input id="trackingInput" placeholder="Número de seguimiento">
+
+<button onclick="track()">Buscar</button>
+
+<p id="resultado"></p>
+
+<a href="index.html">Volver</a>
+
+</body>
+
+</html>
